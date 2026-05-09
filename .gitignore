@@ -10,7 +10,7 @@ dist/
 build/
 
 # Lecture Notes
-03_NOTES/Lecture_and_Assignments/
+03_NOTES/Lecture_Notes/
 *.pdf
 
 # Jupyter Notebooks
