@@ -11,6 +11,8 @@ build/
 
 # Lecture Notes
 03_NOTES/Lecture_Notes/
+
+# Pdf files
 *.pdf
 
 # Jupyter Notebooks
