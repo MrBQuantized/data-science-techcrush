@@ -181,7 +181,6 @@ Simultaneously enrolled in:
 Find my other learning repos:
 - [`ai-ml-techyjaunt`](https://github.com/MrBQuantized/ai-ml-techyjaunt)
 - [`ibm-data-analytics`](https://github.com/MrBQuantized/ibm-data-analytics)
-- [`data-science-projects`](https://github.com/MrBQuantized/data-science-projects)
 
 ---
 
