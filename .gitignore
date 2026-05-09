@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Lecture Notes
+03_NOTES/Lecture_and_Assignments/
+*.pdf
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# Data files (use Kaggle/public links instead)
+02_DATASETS/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.json
+!sample_data/*.csv
+!sample_data/*.json
+
+# Model files
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Secrets
+.env
+secrets.json
+credentials.json
