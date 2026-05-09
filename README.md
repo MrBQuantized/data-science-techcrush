@@ -175,13 +175,12 @@ Physics Graduate · FUTO | Transitioning to AI/ML & Data Science
 
 Simultaneously enrolled in:
 - 📊 **TechCrush Cohort 6** — Data Science *(this repo)*
-- 🎓 **TechyJaunt Cohort 2** — AI/ML
+- 🎓 **TechyJaunt Cohort 8** — AI/ML
 - 🔬 **IBM ITExperience** — Data Analytics
 
 Find my other learning repos:
 - [`ai-ml-techyjaunt`](https://github.com/MrBQuantized/ai-ml-techyjaunt)
 - [`ibm-data-analytics`](https://github.com/MrBQuantized/ibm-data-analytics)
-- [`data-science-projects`](https://github.com/MrBQuantized/data-science-projects)
 
 ---
 
