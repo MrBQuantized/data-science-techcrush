@@ -17,25 +17,7 @@ I'm a **Physics graduate** from FUTO actively transitioning into Data Science an
 ## 🗂️ Repository Structure
 
 ```
-techcrush-data-science/
-│
-├── week-01_introduction/             # Week 1 — Introduction to Data Science
-├── week-02_python/                   # Week 2 — Python Programming
-├── week-03_numpy-pandas-viz/         # Week 3 — NumPy, Pandas & Data Visualization
-├── week-04_statistics-maths/         # Week 4 — Statistics & Maths for Data Science
-├── week-05_eda-sql/                  # Week 5 — Exploratory Data Analysis & SQL
-├── week-06_sql-advanced/             # Week 6 — Advanced SQL & Intro to ML
-├── week-07_machine-learning/         # Week 7 — Machine Learning (Preprocessing & Validation)
-├── week-08_machine-learning-contd/   # Week 8 — Machine Learning Cont'd (Models & Evaluation)
-│
-├── mini-projects/                    # Standalone mini-projects from exercises
-├── resources/                        # Links, references, supplementary materials
-├── notes/                            # Cross-week notes and concept summaries
-├── assets/                           # Images, diagrams, certificates
-│
-├── PROGRESS.md                       # Live weekly progress tracker
-├── CURRICULUM.md                     # Full syllabus reference
-└── README.md                         # This file
+
 ```
 
 Each week folder follows this internal layout:
