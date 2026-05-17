@@ -21,11 +21,11 @@
 
 | Session | Topic | Status | Date | Notes |
 |---|---|---|---|---|
-| D1 | Intro to Data Science + Overview | ⬜ | — | |
-| D2 | Python Setup + Basic Syntax | ⬜ | — | |
-| D3 | Review Quiz + Q&A | ⬜ | — | |
+| D1 | Intro to Data Science + Overview | ✅ | — | |
+| D2 | Python Setup + Basic Syntax | ✅ | — | |
+| D3 | Review Quiz + Q&A | ✅ | — | |
 
-**Week 1 Status:** ⬜ | **Exercises submitted:** ⬜ | **Notes written:** ⬜
+**Week 1 Status:** ✅ | **Exercises submitted:** ✅ | **Notes written:** ⬜
 
 ---
 
@@ -33,11 +33,11 @@
 
 | Session | Topic | Status | Date | Notes |
 |---|---|---|---|---|
-| D1 | Variables, Data Structures, Loops | ⬜ | — | |
-| D2 | Functions, File I/O, OOP | ⬜ | — | |
-| D3 | Coding Exercises + Q&A | ⬜ | — | |
+| D1 | Variables, Data Structures, Loops | ✅ | — | |
+| D2 | Functions, File I/O, OOP | ✅ | — | |
+| D3 | Coding Exercises + Q&A | ✅ | — | |
 
-**Week 2 Status:** ⬜ | **Exercises submitted:** ⬜ | **Notes written:** ⬜
+**Week 2 Status:** ✅ | **Exercises submitted:** ✅ | **Notes written:** ⬜
 
 ---
 
@@ -45,11 +45,11 @@
 
 | Session | Topic | Status | Date | Notes |
 |---|---|---|---|---|
-| D1 | NumPy + Pandas (DataFrames, import, cleaning) | ⬜ | — | |
-| D2 | Matplotlib + Seaborn (plots, heatmaps) | ⬜ | — | |
-| D3 | Hands-on Dataset Exercises + Q&A | ⬜ | — | |
+| D1 | NumPy + Pandas (DataFrames, import, cleaning) | ✅ | — | |
+| D2 | Matplotlib + Seaborn (plots, heatmaps) | ✅ | — | |
+| D3 | Hands-on Dataset Exercises + Q&A | ✅ | — | |
 
-**Week 3 Status:** ⬜ | **Exercises submitted:** ⬜ | **Notes written:** ⬜
+**Week 3 Status:** ✅ | **Exercises submitted:** ✅ | **Notes written:** ⬜
 
 ---
 
@@ -57,11 +57,11 @@
 
 | Session | Topic | Status | Date | Notes |
 |---|---|---|---|---|
-| D1 | Descriptive Stats, Data Types, Central Tendency | ⬜ | — | |
-| D2 | Dispersion, Probability, Distributions | ⬜ | — | |
-| D3 | Stats Applied to DS Problems + Q&A | ⬜ | — | |
+| D1 | Descriptive Stats, Data Types, Central Tendency | ✅ | — | |
+| D2 | Dispersion, Probability, Distributions | ✅ | — | |
+| D3 | Stats Applied to DS Problems + Q&A | ✅ | — | |
 
-**Week 4 Status:** ⬜ | **Exercises submitted:** ⬜ | **Notes written:** ⬜
+**Week 4 Status:** ✅ | **Exercises submitted:** ✅ | **Notes written:** ✅
 
 ---
 
@@ -69,11 +69,11 @@
 
 | Session | Topic | Status | Date | Notes |
 |---|---|---|---|---|
-| D1 | EDA in Python (correlation, outliers, bivariate) | ⬜ | — | |
-| D2 | SQL Basics (SELECT, WHERE, GROUP BY, ORDER BY) | ⬜ | — | |
-| D3 | Business Intelligence + EDA+SQL Practice + Quiz | ⬜ | — | |
+| D1 | EDA in Python (correlation, outliers, bivariate) | ✅ | — | |
+| D2 | SQL Basics (SELECT, WHERE, GROUP BY, ORDER BY) | ✅ | — | |
+| D3 | Business Intelligence + EDA+SQL Practice + Quiz | ✅ | — | |
 
-**Week 5 Status:** ⬜ | **Exercises submitted:** ⬜ | **Notes written:** ⬜
+**Week 5 Status:** ✅ | **Exercises submitted:** ✅ | **Notes written:** ⬜
 
 ---
 
@@ -81,11 +81,11 @@
 
 | Session | Topic | Status | Date | Notes |
 |---|---|---|---|---|
-| D1 | Advanced SQL (CTEs, subqueries, window functions, JOINs) | ⬜ | — | |
-| D2 | Intro to ML (types, workflow, applications) | ⬜ | — | |
-| D3 | SQL + ML Practice Problems + Q&A | ⬜ | — | |
+| D1 | Advanced SQL (CTEs, subqueries, window functions, JOINs) | ✅ | — | |
+| D2 | Intro to ML (types, workflow, applications) | ✅ | — | |
+| D3 | SQL + ML Practice Problems + Q&A | ✅ | — | |
 
-**Week 6 Status:** ⬜ | **Exercises submitted:** ⬜ | **Notes written:** ⬜
+**Week 6 Status:** ✅ | **Exercises submitted:** ✅ | **Notes written:** ⬜
 
 ---
 
@@ -93,11 +93,11 @@
 
 | Session | Topic | Status | Date | Notes |
 |---|---|---|---|---|
-| D1 | Preprocessing — NA handling, normalization, encoding | ⬜ | — | |
-| D2 | Feature engineering, train/test split, cross-validation | ⬜ | — | |
-| D3 | Review + Q&A | ⬜ | — | |
+| D1 | Preprocessing — NA handling, normalization, encoding | ✅ | — | |
+| D2 | Feature engineering, train/test split, cross-validation | ✅ | — | |
+| D3 | Review + Q&A | ✅ | — | |
 
-**Week 7 Status:** ⬜ | **Exercises submitted:** ⬜ | **Notes written:** ⬜
+**Week 7 Status:** ✅ | **Exercises submitted:** ✅ | **Notes written:** ⬜
 
 ---
 
@@ -105,11 +105,11 @@
 
 | Session | Topic | Status | Date | Notes |
 |---|---|---|---|---|
-| D1 | Supervised vs unsupervised; regression vs classification | ⬜ | — | |
-| D2 | Linear/non-linear models, XGBoost, evaluation metrics | ⬜ | — | |
-| D3 | Final Summary + Career Paths Q&A | ⬜ | — | |
+| D1 | Supervised vs unsupervised; regression vs classification | ✅ | — | |
+| D2 | Linear/non-linear models, XGBoost, evaluation metrics | ✅ | — | |
+| D3 | Final Summary + Career Paths Q&A | ✅ | — | |
 
-**Week 8 Status:** ⬜ | **Exercises submitted:** ⬜ | **Notes written:** ⬜
+**Week 8 Status:** ✅ | **Exercises submitted:** ✅ | **Notes written:** ⬜
 
 ---
 
@@ -152,4 +152,4 @@
 
 ---
 
-_Last updated: _(fill in)__
+_Last updated: _05/17/2026__
