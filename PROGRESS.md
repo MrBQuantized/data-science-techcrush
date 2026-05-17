@@ -135,7 +135,7 @@
 | Python problem set | Week 2 | OOP + function exercises | ⬜ | — |
 | Dataset EDA | Week 3 | Real-world dataset analysis | ⬜ | — |
 | Stats applied project | Week 4 | Statistical analysis on data | ⬜ | — |
-| SQL queries practice | Weeks 5–6 | Query writing exercises | ⬜ | — |
+| SQL queries practice | Weeks 5–6 | Query writing exercises | ✅⬜ | — |
 | ML preprocessing pipeline | Week 7 | End-to-end preprocessing | ⬜ | — |
 | Final ML model | Week 8 | Regression/classification model | ⬜ | — |
 
@@ -145,9 +145,9 @@
 
 | Component | Sessions | Done | % |
 |---|---|---|---|
-| D1 Sessions | 8 | 0 | 0% |
-| D2 Sessions | 8 | 0 | 0% |
-| D3 Sessions | 8 | 0 | 0% |
+| D1 Sessions | 8 | 8 | 0% |
+| D2 Sessions | 8 | 8 | 0% |
+| D3 Sessions | 8 | 8 | 0% |
 | **Total Sessions** | **24** | **0** | **0%** |
 
 ---
