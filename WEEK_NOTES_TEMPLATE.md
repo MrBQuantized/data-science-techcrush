@@ -1,6 +1,6 @@
 # 📝 Week [X] — [Theme] Notes
 
-> **Week:** X of 8 | **Date:** _(fill in)_ | **Status:** 🔄 In Progress
+> **Week:** X of 8 | **Period:** _(fill in)_ | **Status:** 🔄 In Progress
 
 ---
 
