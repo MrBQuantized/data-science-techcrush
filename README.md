@@ -1,7 +1,7 @@
 # 📊 TechCrush Data Science Bootcamp — Cohort 6
 
-> **MRBQuantized | OnohLabs**  
-> Scholarship Track: TechCrush Cohort 6 · Data Science  
+> **MRBQuantized | OnohLabs**
+> Scholarship Track: TechCrush Cohort 6 · Data Science
 > Curriculum by: TechCrush
 
 ---
@@ -17,18 +17,35 @@ I'm a **Physics graduate** from FUTO actively transitioning into Data Science an
 ## 🗂️ Repository Structure
 
 ```
-
+data-analytics-techcrush/
+│
+├── week-01_introduction/
+├── week-02_python/
+├── week-03_numpy-pandas-viz/
+├── week-04_statistics-maths/
+├── week-05_eda-sql/
+├── week-06_sql-advanced/
+├── week-07_machine-learning/
+├── week-08_machine-learning-contd/
+│
+├── mini-projects/                 # Standalone projects across weeks
+├── datasets/                      # All datasets used in the bootcamp
+├── assets/                        # Images, diagrams, certificates
+│
+├── PROGRESS.md                    # Live weekly progress tracker
+├── CURRICULUM.md                  # Full syllabus reference
+└── README.md                      # This file
 ```
 
 Each week folder follows this internal layout:
 
 ```
 week-0X_topic/
-├── notes.md          # Session notes (D1, D2, D3)
-├── exercises/        # Coding exercises and problem sets
-│   └── dayX_exercises.ipynb
+├── lectures/         # Tutor-provided materials (slides, notebooks)
+├── my_notes.md       # My personal notes and annotations
+├── exercises/        # Coding exercises, assignments, problem sets
 ├── mini-project/     # Week mini-project (if applicable)
-└── quiz/             # Quiz reflections / answers
+└── quiz/             # Quiz reflections and answers
 ```
 
 ---
@@ -152,12 +169,12 @@ Every week includes:
 
 ## 👤 About Me
 
-**Onoh Blessing Obasi** · @MrBQuantized  
+**Onoh Blessing Obasi** · @MrBQuantized
 Physics Graduate · FUTO | Transitioning to AI/ML & Data Science
 
 Simultaneously enrolled in:
 - 📊 **TechCrush Cohort 6** — Data Science *(this repo)*
-- 🎓 **TechyJaunt Cohort 8** — AI/ML
+- 🎓 **TechyJaunt Cohort 2** — AI/ML
 - 🔬 **IBM ITExperience** — Data Analytics
 
 Find my other learning repos:
@@ -168,7 +185,7 @@ Find my other learning repos:
 
 ## 📜 License
 
-Personal educational documentation.  
+Personal educational documentation.
 My original code, notes, and exercises are under the [MIT License](LICENSE).
 
 ---
