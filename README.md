@@ -17,7 +17,7 @@ I'm a **Physics graduate** from FUTO actively transitioning into Data Science an
 ## 🗂️ Repository Structure
 
 ```
-data-analytics-techcrush/
+data-science-techcrush/
 │
 ├── week-01_introduction/
 ├── week-02_python/
@@ -34,6 +34,9 @@ data-analytics-techcrush/
 │
 ├── PROGRESS.md                    # Live weekly progress tracker
 ├── CURRICULUM.md                  # Full syllabus reference
+├── RESOURCES.md                   # Curated supplementary resources by week
+├── WEEK_NOTES_TEMPLATE.md         # Reusable notes template for each week
+├── .gitignore                     # Git ignore rules
 └── README.md                      # This file
 ```
 
@@ -191,5 +194,5 @@ My original code, notes, and exercises are under the [MIT License](LICENSE).
 ---
 
 <div align="center">
-  <sub>Built with curiosity ⚡ | OnohLabs · 2025</sub>
+  <sub>Built with curiosity ⚡ | OnohLabs · 2026</sub>
 </div>
