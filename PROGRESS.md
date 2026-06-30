@@ -108,8 +108,7 @@
 | 5 — Presentation | Present to cohort | ✅ |
 
 **Chosen Project:** _Urbanest Hospitality_  
-**Dataset:** _[hotel-booking-demand](https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand)_  
-**Repo/Notebook Link:** _[Hospitality Model](https://github.com/MrBQuantized/data-science-techcrush/tree/main/week-09_capstone_project)_
+**Dataset:** _[hotel-booking-demand](https://https://github.com/MrBQuantized/data-science-techcrush/blob/main/week-09_capstone_project/G6_Hospitaity_Model.ipynb)_
 
 ---
 
