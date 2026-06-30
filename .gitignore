@@ -56,3 +56,6 @@ credentials.json
 
 # Tutor lecture notebooks
 week-*/lectures/*.ipynb
+
+# Folder
+miscellaneous/

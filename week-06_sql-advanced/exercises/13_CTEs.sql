@@ -35,7 +35,7 @@ GROUP BY gender
 SELECT *
 FROM CTE_Example
 
--- CTEs are a better option than subqueries becuase of readability-the syntax is easier to read. 
+-- CTEs are a better option than subqueries because of readability-the syntax is easier to read. 
 
 -- We can also write this using a subquery
 SELECT AVG(avg_sal) avg_sal

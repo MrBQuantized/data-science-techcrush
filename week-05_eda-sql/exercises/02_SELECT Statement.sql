@@ -41,9 +41,9 @@ SELECT first_name, last_name, birth_date,
 (age + 10) * 10 AS '(age + 10) * 10' 
 FROM employee_demographics
 
- -- SQL server is stricter and prefers explicit naming unlike the messy and auto-generated name in Mysql. 
- -- A pro tip - we always alias computed columns (even in MySQL).
-  
+-- SQL server is stricter and prefers explicit naming unlike the messy and auto-generated name in Mysql. 
+-- A pro tip - we always alias computed columns (even in MySQL).
+
 -- DISTINCT: It is used to return only distinct (different) values. It eliminates duplicate rows from the result set.
 SELECT DISTINCT gender
 FROM employee_demographics  

@@ -28,14 +28,12 @@ data-science-techcrush/
 ├── week-07_machine-learning/
 ├── week-08_machine-learning-contd/
 │
-├── mini-projects/                 # Standalone projects across weeks
-├── datasets/                      # All datasets used in the bootcamp
+├── week-09_capstone_project/      # Capstone project for the program
 ├── assets/                        # Images, diagrams, certificates
 │
 ├── PROGRESS.md                    # Live weekly progress tracker
 ├── CURRICULUM.md                  # Full syllabus reference
 ├── RESOURCES.md                   # Curated supplementary resources by week
-├── WEEK_NOTES_TEMPLATE.md         # Reusable notes template for each week
 ├── .gitignore                     # Git ignore rules
 └── README.md                      # This file
 ```
@@ -44,11 +42,8 @@ Each week folder follows this internal layout:
 
 ```
 week-0X_topic/
-├── lectures/         # Tutor-provided materials (slides, notebooks)
-├── my_notes.md       # My personal notes and annotations
+├── notes/            # Jupyter notebooks from lessons
 ├── exercises/        # Coding exercises, assignments, problem sets
-├── mini-project/     # Week mini-project (if applicable)
-└── quiz/             # Quiz reflections and answers
 ```
 
 ---
