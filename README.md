@@ -52,14 +52,14 @@ week-0X_topic/
 
 | Week | Theme | Key Topics | Status |
 |---|---|---|---|
-| 01 | Introduction | Data science overview, Python setup, DS workflow | ⬜ Not Started |
-| 02 | Python | Variables, data structures, OOP, file I/O | ⬜ Not Started |
-| 03 | NumPy, Pandas & Viz | Arrays, DataFrames, Matplotlib, Seaborn | ⬜ Not Started |
-| 04 | Statistics & Maths | Descriptive stats, probability, distributions | ⬜ Not Started |
-| 05 | EDA & SQL Basics | EDA in Python, relational DBs, basic queries | ⬜ Not Started |
-| 06 | Advanced SQL & ML Intro | CTEs, window functions, JOINs, ML overview | ⬜ Not Started |
-| 07 | Machine Learning | Preprocessing, feature engineering, cross-validation | ⬜ Not Started |
-| 08 | ML Cont'd | Supervised learning, linear/tree models, evaluation | ⬜ Not Started |
+| 01 | Introduction | Data science overview, Python setup, DS workflow | ✅ Completed |
+| 02 | Python | Variables, data structures, OOP, file I/O | ✅ Completed |
+| 03 | NumPy, Pandas & Viz | Arrays, DataFrames, Matplotlib, Seaborn | ✅ Completed |
+| 04 | Statistics & Maths | Descriptive stats, probability, distributions | ✅ Completed |
+| 05 | EDA & SQL Basics | EDA in Python, relational DBs, basic queries | ✅ Completed |
+| 06 | Advanced SQL & ML Intro | CTEs, window functions, JOINs, ML overview | ✅ Completed |
+| 07 | Machine Learning | Preprocessing, feature engineering, cross-validation | ✅ Completed |
+| 08 | ML Cont'd | Supervised learning, linear/tree models, evaluation | ✅ Completed |
 
 **Format:** 3 sessions per week (D1, D2, D3) · D3 is always review + Q&A
 
