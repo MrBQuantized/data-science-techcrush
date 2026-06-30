@@ -42,11 +42,6 @@ desktop.ini
 secrets.json
 credentials.json
 
-# Tutor-provided and private files
-*.pdf
-*.docx
-*.doc
-
 # Datasets
 *.csv
 *.tsv
@@ -54,8 +49,11 @@ credentials.json
 *.xls
 *.zip
 
-# Tutor lecture notebooks
+# Tutor-provided and private files
 week-*/lectures/*.ipynb
+week-*/lectures/*.pdf
+week-*/lectures/*.docx
+week-*/lectures/*.pptx
 
 # Folder
 miscellaneous/
